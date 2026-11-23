@@ -35,5 +35,5 @@ Topic: **mechanical engineering**
 
 
 ## Part B: possible future technology
-* Idea
+* 
   * Detail
